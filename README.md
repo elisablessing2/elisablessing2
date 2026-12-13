@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I am Elisa Blessing, an aspire game programmer based in Malaysia.
+
+I am learning to design and build interesting games.
+
+My main technologies are UnityEngine and C#. 
+
+If you like to connect with me, feel free to visit my linkedin account on
 <!--
 **elisablessing2/elisablessing2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
